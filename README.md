@@ -165,3 +165,26 @@ while True:
         print("Menu tidak valid!")
 
 
+
+
+
+
+
+
+
+
+ 
+  HASIL :
+  
+ === SISTEM PERPUSTAKAAN ===
+1. Tambah Buku
+2. Tampilkan Buku
+3. Tambah Anggota
+4. Tampilkan Anggota
+5. Pinjam Buku
+6. Tampilkan Peminjaman
+0. Keluar
+Pilih menu: 0
+Terima kasih!
+
+
